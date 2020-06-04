@@ -19,9 +19,9 @@ OR
 2. Build to your own compiler.
 
 ## How to play   
-Using rudder(↑,←,↓,→), move snake.   
-Be careful,don't hit the wall and snake's tail.   
-Eat as many fruit and get best score!   
+* Using rudder(↑,←,↓,→), move snake.   
+* Be careful,don't hit the wall and snake's tail.   
+* Eat as many fruit and get best score!   
 
 ## Language
 **C** Only
