@@ -1,4 +1,4 @@
-# About Stage  s
+# About Stages
 ![image](https://user-images.githubusercontent.com/51183347/83751709-3dcd5100-a6a2-11ea-9478-baf1db471898.png)   
 In this Game, you can choose stage what you want to play after selecting Mode.  
 The best scores for each stage are stored in the local folder.  
